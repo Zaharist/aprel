@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprel' — Профессиональная фотосъёмка с индивидуальным подходом</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Навигация -->
+    <nav class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex-shrink-0">
+                    <span class="text-2xl md:text-3xl font-bold text-gray-900">Aprel'</span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-gray-700 hover:text-gray-900 font-medium transition">Услуги</a>
+                    <a href="#advantages" class="text-gray-700 hover:text-gray-900 font-medium transition">Преимущества</a>
+                    <a href="#reviews" class="text-gray-700 hover:text-gray-900 font-medium transition">Отзывы</a>
+                    <a href="#about" class="text-gray-700 hover:text-gray-900 font-medium transition">О нас</a>
+                    <a href="#contacts" class="bg-gray-900 text-white px-6 py-2.5 rounded-lg hover:bg-gray-800 transition font-medium">Связаться</a>
+                </div>
+                <div class="md:hidden">
+                    <a href="#contacts" class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-medium">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 md:pt-32 pb-16 md:pb-24 bg-gradient-to-br from-gray-50 to-stone-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight mb-6">
+                    Создаём фотографии,<br>которые <span class="text-stone-600">живут вечно</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-8 md:mb-10 max-w-2xl mx-auto leading-relaxed">
+                    Профессиональная фотосъёмка с индивидуальным подходом к каждому клиенту. Качество, которое превосходит ожидания.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#contacts" class="bg-gray-900 text-white px-8 py-4 rounded-xl hover:bg-gray-800 transition font-semibold text-lg shadow-lg hover:shadow-xl w-full sm:w-auto">
+                        Забронировать съёмку
+                    </a>
+                    <a href="#services" class="bg-white text-gray-900 px-8 py-4 rounded-xl hover:bg-gray-50 transition font-semibold text-lg border-2 border-gray-200 w-full sm:w-auto">
+                        Посмотреть услуги
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Наши услуги</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Полный спектр фотографических услуг для любых событий и задач</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition border border-gray-100">
+                    <div class="text-4xl mb-4">📸</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">Портретная съёмка</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Индивидуальные и семейные портреты в студии или на локации. Подчеркнём вашу уникальность.</p>
+                    <p class="text-2xl font-bold text-gray-900">от €150</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition border border-gray-100">
+                    <div class="text-4xl mb-4">💍</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">Свадебная съёмка</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Полный день вашей свадьбы с эмоциями и деталями. Сохраним каждый важный момент.</p>
+                    <p class="text-2xl font-bold text-gray-900">от €800</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition border border-gray-100">
+                    <div class="text-4xl mb-4">👶</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">Детская фотосессия</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Бережная съёмка новорождённых и детей. Запечатлим самые трогательные мгновения.</p>
+                    <p class="text-2xl font-bold text-gray-900">от €180</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition border border-gray-100">
+                    <div class="text-4xl mb-4">🎉</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">Событийная съёмка</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Дни рождения, корпоративы, юбилеи. Атмосфера вашего праздника в кадре.</p>
+                    <p class="text-2xl font-bold text-gray-900">от €250</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition border border-gray-100">
+                    <div class="text-4xl mb-4">💼</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">Бизнес-портреты</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Профессиональные фото для сайта, резюме и социальных сетей. Ваш лучший образ.</p>
+                    <p class="text-2xl font-bold text-gray-900">от €120</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl hover:shadow-xl transition border border-gray-100">
+                    <div class="text-4xl mb-4">🏢</div>
+                    <h3 class="text-xl md:text-2xl font-bold text-gray-900 mb-3">Коммерческая съёмка</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Фото для бизнеса, каталогов, рекламы. Качество, которое продаёт.</p>
+                    <p class="text-2xl font-bold text-gray-900">от €300</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Условия работы -->
+    <section class="py-16 md:py-20 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Условия работы</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="font-bold text-gray-900 mb-2">📅 Бронирование</h4>
+                    <p class="text-gray-600">Предоплата 30% для резервирования даты</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="font-bold text-gray-900 mb-2">⏱️ Сроки</h4>
+                    <p class="text-gray-600">Готовые фотографии через 5-7 дней после съёмки</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="font-bold text-gray-900 mb-2">🖼️ Обработка</h4>
+                    <p class="text-gray-600">Профессиональная ретушь всех отобранных кадров</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h4 class="font-bold text-gray-900 mb-2">💾 Формат</h4>
+                    <p class="text-gray-600">Цифровые файлы высокого разрешения + онлайн-галерея</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="advantages" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Почему выбирают нас</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Качество и подход, которые делают нас особенными</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl">
+                    <div class="text-3xl flex-shrink-0">🎯</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Индивидуальный подход</h3>
+                        <p class="text-gray-600">Изучаем ваши пожелания и создаём уникальную концепцию для каждой съёмки</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl">
+                    <div class="text-3xl flex-shrink-0">⭐</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Высокое качество</h3>
+                        <p class="text-gray-600">Профессиональное оборудование и многолетний опыт гарантируют отличный результат</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl">
+                    <div class="text-3xl flex-shrink-0">💎</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Внимание к деталям</h3>
+                        <p class="text-gray-600">Тщательно работаем над композицией, светом и атмосферой каждого кадра</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl">
+                    <div class="text-3xl flex-shrink-0">🤝</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Комфортная атмосфера</h3>
+                        <p class="text-gray-600">Создаём расслабленную обстановку, чтобы вы чувствовали себя естественно</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl">
+                    <div class="text-3xl flex-shrink-0">⚡</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Быстрая обработка</h3>
+                        <p class="text-gray-600">Получите готовые фотографии в течение недели после съёмки</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4 p-6 bg-gray-50 rounded-xl">
+                    <div class="text-3xl flex-shrink-0">🎨</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Авторский стиль</h3>
+                        <p class="text-gray-600">Узнаваемая эстетика и творческий взгляд в каждой фотографии</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="py-16 md:py-24 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Отзывы клиентов</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Мнения тех, кто уже доверил нам свои важные моменты</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Невероятные фотографии с нашей свадьбы! Каждый кадр пропитан эмоциями и любовью. Aprel' смогла поймать самые трогательные моменты, о которых мы даже не знали. Пересматриваем альбом каждую неделю и каждый раз находим новые детали."</p>
+                    <div>
+                        <p class="font-bold text-gray-900">Елена и Михаил</p>
+                        <p class="text-gray-600 text-sm">Молодожёны, Нью-Йорк</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Заказывали семейную фотосессию с тремя детьми. Переживали, что малыши не усидят на месте, но фотограф нашла подход к каждому! Получились живые, искренние снимки. Профессионализм и любовь к своему делу чувствуются в каждом кадре."</p>
+                    <div>
+                        <p class="font-bold text-gray-900">Анна Соколова</p>
+                        <p class="text-gray-600 text-sm">Мама троих детей, Бруклин</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <div class="flex mb-4">
+                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 leading-relaxed italic">"Нужны были бизнес-портреты для сайта компании. Результат превзошёл все ожидания — строгие, стильные, современные фотографии. Коллеги спрашивают, где снимали. Рекомендую Aprel' всем своим деловым партнёрам!"</p>
+                    <div>
+                        <p class="font-bold text-gray-900">Дмитрий Волков</p>
+                        <p class="text-gray-600 text-sm">Предприниматель, Манхэттен</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">О нас</h2>
+                <div class="text-lg text-gray-700 leading-relaxed space-y-4 max-w-3xl mx-auto">
+                    <p>
+                        <strong>Aprel'</strong> — это больше, чем просто фотостудия. Это пространство, где рождаются воспоминания, застывшие во времени.
+                    </p>
+                    <p>
+                        Мы специализируемся на создании фотографий, которые отражают настоящие эмоции и искренние моменты. Наш подход основан на глубоком понимании того, что каждый клиент уникален, и каждая история заслуживает особого внимания.
+                    </p>
+                    <p>
+                        Используя профессиональное оборудование последнего поколения и многолетний опыт, мы создаём снимки высочайшего качества. Но главное — мы умеем видеть красоту в деталях и передавать атмосферу момента.
+                    </p>
+                    <p class="font-semibold text-gray-900">
+                        Доверьте нам свои важные моменты — мы сохраним их навсегда.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="py-16 md:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Свяжитесь с нами</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Готовы обсудить вашу съёмку? Напишите нам!</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-white p-8 rounded-2xl shadow-md mb-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Контактная информация</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl">📞</div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Телефон</p>
+                                    <a href="tel:+32608574" class="text-gray-600 hover:text-gray-900">+326 08 5745</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl">📍</div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Адрес</p>
+                                    <p class="text-gray-600">Long Island line 145</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="text-2xl">⏰</div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Режим работы</p>
+                                    <p class="text-gray-600">Ежедневно, по предварительной записи</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-stone-100 p-6 rounded-xl">
+                        <p class="text-sm text-gray-600">
+                            💡 <strong>Совет:</strong> Бронируйте съёмку заранее, особенно в сезон свадеб (май-сентябрь)
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Форма обратной связи</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Ваше имя</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-transparent" placeholder="Иван Иванов">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Телефон</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-transparent" placeholder="+1 234 567 8900">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-transparent" placeholder="example@mail.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Тип съёмки</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-transparent">
+                                <option>Выберите услугу</option>
+                                <option>Портретная съёмка</option>
+                                <option>Свадебная съёмка</option>
+                                <option>Детская фотосессия</option>
+                                <option>Событийная съёмка</option>
+                                <option>Бизнес-портреты</option>
+                                <option>Коммерческая съёмка</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Сообщение</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 focus:border-transparent" placeholder="Расскажите о ваших пожеланиях..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gray-900 text-white px-6 py-4 rounded-lg hover:bg-gray-800 transition font-semibold text-lg shadow-lg hover:shadow-xl">
+                            Отправить заявку
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Aprel'</h3>
+                    <p class="text-gray-400">Профессиональная фотография с душой</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Навигация</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#services" class="hover:text-white transition">Услуги</a></li>
+                        <li><a href="#advantages" class="hover:text-white transition">Преимущества</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition">Отзывы</a></li>
+                        <li><a href="#about" class="hover:text-white transition">О нас</a></li>
+                        <li><a href="#contacts" class="hover:text-white transition">Контакты</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Контакты</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>+326 08 5745</li>
+                        <li>Long Island line 145</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Aprel'. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
